@@ -1,0 +1,2 @@
+# advancedSmartBot
+trading expert
